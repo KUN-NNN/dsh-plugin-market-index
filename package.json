@@ -1,0 +1,13 @@
+{
+  "name": "dsh-plugin-market-index-mirror",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "semver": "^7.7.3",
+    "yaml": "^2.8.1",
+    "@deepseek-ai/dsh-plugin-market-index": "^0.2.2-rc.3"
+  }
+}
